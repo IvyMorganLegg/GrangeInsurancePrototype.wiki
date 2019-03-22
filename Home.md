@@ -1,4 +1,4 @@
-This app was made by MoblileTeam2 @ Grange Insurance
+This app was made by MobileTeam2 @ Grange Insurance
 
 Original Repository here: https://github.com/nulray/mobl2
 
